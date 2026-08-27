@@ -1,0 +1,15 @@
+# CMake build directory
+build/
+
+# Compiled executable
+server
+
+# VS Code settings
+.vscode/
+
+# Other IDE files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
